@@ -9,6 +9,7 @@ What Has been added?
 Added features include changes to how the debug features function without removing functionality or reducing stability of features. It introduces a modular system for features we add so you can cherry-pick what you actually want to use. We added experimental microcode options out of the scope for ZeldaRET's project and a more open development style that. It is more free in developer freedom and processing commits. we will never ban you from our organization unless you cause a community wide disaster (we only have done this once)
 
 Can we reuse code? Can we use it as a reference? Can we use this for the base of our own oot repo?
+
 The simple answer is Yes! That's how open source works.
 
 Are we a PC port?
