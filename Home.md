@@ -13,4 +13,5 @@ Can we reuse code? Can we use it as a reference? Can we use this for the base of
 The simple answer is Yes! That's how open source works.
 
 Are we a PC port?
+
 No! We aren't as anal about this as ZeldaRET itself but don't ask us how to compile on non nintendo64 platforms We offer tools to get it working on other platforms but the code itself is always SGI hardware specific. We are in discussions on how to handle n64-recomp. Even though ZeldaRET really does not want PC ports we see some people there contribute to recomp so we are assuming we aren't in the wrong. Our policy is we aren't policing this but please respect upstream.
