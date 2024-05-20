@@ -2,7 +2,7 @@ Welcome to the HackerOoT wiki!
 
 Differences between "ZeldaRET" and HackerOOT
 
-Though ZeldaRET's project does encourage modding their main goal prioritizes matching on a binary level. because HackerOOT will never match due to the team making decisions to aggressively improve the modding experience we don't make the effort to make sure it matches. with that said it is a fork that regularly syncs with ZeldaRET's code and tool makers support both including many ZeldaRET members.
+Though ZeldaRET's project does encourage modding their main goal prioritizes matching on a binary level. because HackerOOT will never match due to the team making decisions to aggressively improve the modding experience we don't make the effort to make sure it matches. With that said it is a fork that regularly syncs with ZeldaRET's code and tool makers support both including many ZeldaRET members.
 
 What Has been added?
 
